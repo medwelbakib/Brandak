@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CodePulse · Le pouls de votre équipe pendant la nuit du code</title>
+  <meta name="description" content="CodePulse accompagne votre équipe toute la Nuit de l'Info : compte à rebours, défis, énergie de l'équipe et rappels.">
+  <meta name="theme-color" content="#0B0D2E">
+
+  <!-- Aperçu de partage : image OG Brandak -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://codepulse-ndi.vercel.app/">
+  <meta property="og:title" content="CodePulse">
+  <meta property="og:description" content="Le pouls de votre équipe pendant la nuit du code.">
+  <meta property="og:image" content="https://codepulse-ndi.vercel.app/brandak/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://codepulse-ndi.vercel.app/brandak/og.png">
+
+  <link rel="icon" href="/brandak/favicon.png">
+  <link rel="apple-touch-icon" href="/brandak/icon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Écran de lancement -->
+  <div id="splash" aria-hidden="true">
+    <img src="/brandak/splash.webp" alt="">
+  </div>
+
+  <!-- Onboarding : 3 illustrations Brandak -->
+  <section id="onboarding" class="onboarding" hidden>
+    <button class="skip" data-action="finish-onboarding">Passer</button>
+    <div class="slides">
+      <article class="slide is-active">
+        <img src="/brandak/onboarding-defis.webp" alt="Illustration : un défi passe de « Nouveau défi » à « Validé »">
+        <h2>Tous vos défis, <span class="grad">une seule liste</span></h2>
+        <p>Ajoutez les défis que l'équipe relève cette nuit et cochez-les au fur et à mesure.</p>
+      </article>
+      <article class="slide">
+        <img src="/brandak/onboarding-equipe.webp" alt="Illustration : un membre au centre, relié à ses coéquipiers">
+        <h2>Le pouls <span class="grad">de l'équipe</span></h2>
+        <p>Chacun indique son énergie. Quand le pouls baisse, c'est l'heure de la pause.</p>
+      </article>
+      <article class="slide">
+        <img src="/brandak/onboarding-alertes.webp" alt="Illustration : rappels « Rendu des défis : 8 h » et « Pause pizza servie »">
+        <h2>Ne ratez <span class="grad">aucune échéance</span></h2>
+        <p>Compte à rebours jusqu'à 8 h et rappels pour les rendus et les pauses.</p>
+      </article>
+    </div>
+    <div class="ob-foot">
+      <div class="dots"><i class="on"></i><i></i><i></i></div>
+      <button class="btn btn-primary" data-action="next-slide">Suivant</button>
+    </div>
+  </section>
+
+  <!-- Application -->
+  <div id="app" hidden>
+    <header class="topbar">
+      <a href="#/" class="brand">
+        <img src="/brandak/icon.png" alt="" width="36" height="36">
+        <span>Code<b>Pulse</b></span>
+      </a>
+      <a href="#/aide" class="icon-btn" aria-label="Aide">?</a>
+    </header>
+
+    <main id="view" tabindex="-1"></main>
+
+    <nav class="tabbar" aria-label="Navigation">
+      <a href="#/" data-tab="/"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Pouls</span></a>
+      <a href="#/defis" data-tab="/defis"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>Défis</span></a>
+      <a href="#/equipe" data-tab="/equipe"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M16 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6.3"/></svg><span>Équipe</span></a>
+      <a href="#/alertes" data-tab="/alertes"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg><span>Rappels</span></a>
+    </nav>
+  </div>
+
+  <template id="t-empty">
+    <div class="empty">
+      <img alt="">
+      <h3></h3>
+      <p></p>
+    </div>
+  </template>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

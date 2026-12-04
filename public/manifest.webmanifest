@@ -1,0 +1,10 @@
+{
+  "name": "CodePulse",
+  "short_name": "CodePulse",
+  "description": "Le pouls de votre équipe pendant la nuit du code",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0D2E",
+  "theme_color": "#0B0D2E",
+  "icons": [{ "src": "/brandak/icon.png", "sizes": "512x512", "type": "image/png" }]
+}
