@@ -37,6 +37,7 @@ if (DEMO) {
     { id: "c", name: "Mariem", role: "Design", energy: 75 },
   ];
   state.challenges.push({ id: "x", title: "Accessibilité : contraste et clavier", tag: "Défi", done: false });
+  if (new URLSearchParams(location.search).has("fin")) state.challenges.forEach((c) => (c.done = true));
 }
 const save = () => { if (!DEMO) localStorage.setItem(KEY, JSON.stringify(state)); };
 

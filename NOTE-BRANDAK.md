@@ -34,6 +34,8 @@ L'appli utilise exactement ces trois couleurs dans son CSS. Les illustrations on
 | Image OG « feature » | Aperçu affiché quand on partage le lien (WhatsApp, LinkedIn, Discord…) | Elle montre **une vraie capture de l'appli** : nous avons importé nos captures d'écran dans Brandak (Données → Captures de l'appli). |
 
 ## Design détourné
+> **Preuve en image :** `designs-brandak/preuve-design-detourne.png` montre le certificat d'origine à côté de notre version, puis les deux états de la récompense dans l'appli (verrouillée et débloquée). L'export d'origine est aussi fourni : `designs-brandak/certificat-original.png`.
+
 **Le certificat de réussite (catégorie « Rapports et exports ») est devenu le « Certificat de survie ».**
 - À l'origine, c'est un certificat de fin de formation (« Parcours Développer avec l'IA, 6 modules »).
 - Nous l'avons transformé en **« CERTIFICAT DE SURVIE », décerné à l'Équipe CodePulse « pour avoir survécu à La Nuit de l'Info 2026, de 16 h 30 à 8 h »**.
